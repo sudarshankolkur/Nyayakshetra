@@ -1,0 +1,4 @@
+project_id = "sxuhrwsfsxisfymmhygm"
+
+[functions.analyze-case]
+verify_jwt = false

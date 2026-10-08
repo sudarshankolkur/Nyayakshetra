@@ -1,0 +1,4 @@
+CREATE POLICY "Authenticated can view lawyer photos" ON storage.objects FOR SELECT TO authenticated USING (bucket_id = 'lawyer-photos');
+CREATE POLICY "Lawyers upload own photo" ON storage.objects FOR INSERT TO authenticated WITH CHECK (bucket_id = 'lawyer-photos' AND (storage.foldername(name))[1] = auth.uid()::text);
+CREATE POLICY "Lawyers update own photo" ON storage.objects FOR UPDATE TO authenticated USING (bucket_id = 'lawyer-photos' AND (storage.foldername(name))[1] = auth.uid()::text);
+CREATE POLICY "Lawyers delete own photo" ON storage.objects FOR DELETE TO authenticated USING (bucket_id = 'lawyer-photos' AND (storage.foldername(name))[1] = auth.uid()::text);

@@ -1,0 +1,2 @@
+- Username login goes through the `login-with-username` edge function (server resolves username → email and signs in); never expose emails to the browser for lookup.
+- Lawyer signup details are stored in user metadata (`lawyer_details`) and the `lawyers` row is created on first sign-in, because email confirmation means no session at signup time.

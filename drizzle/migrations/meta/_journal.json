@@ -1,0 +1,41 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1790602222119,
+      "tag": "0000_lawyer_photos_policies",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1790754549961,
+      "tag": "0001_conversation_status_lifecycle",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1790843014161,
+      "tag": "0002_allow_close_contact",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1790845419034,
+      "tag": "0003_username_login_and_google_roles",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1790846907986,
+      "tag": "0004_allow_new_request_after_close",
+      "breakpoints": true
+    }
+  ]
+}
